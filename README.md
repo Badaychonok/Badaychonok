@@ -37,6 +37,12 @@ class Badaychonok:
 ### `~/projects`
 
 <!-- projects:start -->
+<p>
+  <a href="https://github.com/HuySuyVCHay/voice-assistant-gemini"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-0.svg" width="49%"></a>
+  <a href="https://github.com/HuySuyVCHay/15"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-1.svg" width="49%"></a>
+  <a href="https://github.com/HuySuyVCHay/14"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-2.svg" width="49%"></a>
+  <a href="https://github.com/HuySuyVCHay/13"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-3.svg" width="49%"></a>
+</p>
 <!-- projects:end -->
 
 <img src="./assets/divider.svg" width="100%">
