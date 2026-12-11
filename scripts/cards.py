@@ -336,3 +336,5 @@ if __name__ == "__main__":
     for i, r in enumerate(projects):
         open(f"{OUT}/project-{i}.svg", "w").write(project_card(r))
     update_readme(projects)
+    json.dump([{k: r[k] for k in ("name", "description", "stargazerCount", "pushedAt")} for r in u["repositories"]["nodes"]],
+              open(f"{OUT}/repos.json", "w"), ensure_ascii=False, indent=1)
