@@ -46,6 +46,8 @@ class Badaychonok:
   <a href="https://github.com/HuySuyVCHay/uzum-seller-bot"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-1.svg" width="49%"></a>
   <a href="https://github.com/HuySuyVCHay/telegram-business-bot"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-2.svg" width="49%"></a>
   <a href="https://github.com/HuySuyVCHay/stroymaster-demo"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-3.svg" width="49%"></a>
+  <a href="https://github.com/HuySuyVCHay/smartphone-ai-database"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-4.svg" width="49%"></a>
+  <a href="https://github.com/HuySuyVCHay/telegram-bot-template"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-5.svg" width="49%"></a>
 </p>
 <!-- projects:end -->
 
