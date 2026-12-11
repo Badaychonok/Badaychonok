@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="./resume/badaychonok_Python.pdf"><img src="https://img.shields.io/badge/Резюме-PDF-0b0f0c?style=flat-square&logo=readdotcv&logoColor=e3b341"></a>
   <a href="https://t.me/badaychonok"><img src="https://img.shields.io/badge/Telegram-@badaychonok-0b0f0c?style=flat-square&logo=telegram&logoColor=39d353"></a>
   <img src="https://komarev.com/ghpvc/?username=HuySuyVCHay&label=visitors&color=0e4429&style=flat-square">
 </p>
