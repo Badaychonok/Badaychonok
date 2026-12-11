@@ -39,9 +39,9 @@ class Badaychonok:
 <!-- projects:start -->
 <p>
   <a href="https://github.com/HuySuyVCHay/voice-assistant-gemini"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-0.svg" width="49%"></a>
-  <a href="https://github.com/HuySuyVCHay/15"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-1.svg" width="49%"></a>
-  <a href="https://github.com/HuySuyVCHay/14"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-2.svg" width="49%"></a>
-  <a href="https://github.com/HuySuyVCHay/13"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-3.svg" width="49%"></a>
+  <a href="https://github.com/HuySuyVCHay/uzum-seller-bot"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-1.svg" width="49%"></a>
+  <a href="https://github.com/HuySuyVCHay/telegram-business-bot"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-2.svg" width="49%"></a>
+  <a href="https://github.com/HuySuyVCHay/stroymaster-demo"><img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/project-3.svg" width="49%"></a>
 </p>
 <!-- projects:end -->
 
