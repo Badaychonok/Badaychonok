@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="badaychonok">
+  <img src="./assets/header.svg" width="100%" alt="badaychonok — Junior Python Developer">
 </p>
 
 <p align="center">
-  <a href="https://t.me/badaychonok"><img src="https://img.shields.io/badge/@badaychonok-0b0f0c?style=flat-square&logo=telegram&logoColor=39d353"></a>
+  <a href="https://t.me/badaychonok"><img src="https://img.shields.io/badge/Telegram-@badaychonok-0b0f0c?style=flat-square&logo=telegram&logoColor=39d353"></a>
   <img src="https://komarev.com/ghpvc/?username=HuySuyVCHay&label=visitors&color=0e4429&style=flat-square">
 </p>
 
@@ -13,23 +13,27 @@
 
 ```python
 class Badaychonok:
-    language = "Python"
-    builds   = ["telegram-боты", "автоматизация", "бэкенд"]
-    status   = "только начинаю — учусь на своих проектах"
-    contact  = "t.me/badaychonok"
+    role    = "Junior Python Developer"
+    builds  = ["Telegram-боты", "REST API на Django", "автоматизация"]
+    now     = "голосовой помощник ПИПКА и бот для продавцов Uzum"
+    goal    = "стажировка / junior в бэкенде"
+    contact = "t.me/badaychonok"
 ```
 
 <img src="./assets/divider.svg" width="100%">
 
-### `~/inventory`
+### `~/stack`
 
 <p>
   <img src="https://img.shields.io/badge/Python-0b0f0c?style=for-the-badge&logo=python&logoColor=39d353">
+  <img src="https://img.shields.io/badge/Django-0b0f0c?style=for-the-badge&logo=django&logoColor=39d353">
+  <img src="https://img.shields.io/badge/DRF-0b0f0c?style=for-the-badge&logo=django&logoColor=39d353">
   <img src="https://img.shields.io/badge/aiogram-0b0f0c?style=for-the-badge&logo=telegram&logoColor=39d353">
+  <img src="https://img.shields.io/badge/pyTelegramBotAPI-0b0f0c?style=for-the-badge&logo=telegram&logoColor=39d353">
+  <img src="https://img.shields.io/badge/Flask-0b0f0c?style=for-the-badge&logo=flask&logoColor=39d353">
   <img src="https://img.shields.io/badge/SQLite-0b0f0c?style=for-the-badge&logo=sqlite&logoColor=39d353">
+  <img src="https://img.shields.io/badge/PySide6-0b0f0c?style=for-the-badge&logo=qt&logoColor=39d353">
   <img src="https://img.shields.io/badge/Git-0b0f0c?style=for-the-badge&logo=git&logoColor=39d353">
-  <img src="https://img.shields.io/badge/Linux-0b0f0c?style=for-the-badge&logo=linux&logoColor=39d353">
-  <img src="https://img.shields.io/badge/VS_Code-0b0f0c?style=for-the-badge&logo=visualstudiocode&logoColor=39d353">
 </p>
 
 <img src="./assets/divider.svg" width="100%">
@@ -55,7 +59,7 @@ class Badaychonok:
 </p>
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=HuySuyVCHay&hide_border=true&background=0b0f0c&ring=39d353&fire=39d353&currStreakLabel=39d353&sideLabels=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=4d7a5a&stroke=1f6f3a" width="99%">
+  <img src="https://streak-stats.demolab.com?user=HuySuyVCHay&hide_border=true&background=0b0f0c&ring=39d353&fire=e3b341&currStreakLabel=39d353&sideLabels=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=4d7a5a&stroke=1f6f3a" width="99%">
 </p>
 
 <img src="./assets/divider.svg" width="100%">

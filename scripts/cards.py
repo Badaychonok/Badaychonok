@@ -11,6 +11,9 @@ USER = os.environ.get("GH_USER", "HuySuyVCHay")
 OUT = sys.argv[1] if len(sys.argv) > 1 else "dist"
 README = "README.md"
 RAW = f"https://raw.githubusercontent.com/{USER}/{USER}/output"
+# закреплённые проекты, в этом порядке
+FEATURED = ["voice-assistant-gemini", "uzum-seller-bot", "telegram-business-bot",
+            "stroymaster-demo", "smartphone-ai-database", "telegram-bot-template"]
 
 BG, PANEL, BORDER, GREEN, LIGHT, TEXT, MUTED = "#0b0f0c", "#0f1a12", "#1f6f3a", "#39d353", "#7ee787", "#c9d1d9", "#8b949e"
 SHADES = ["#39d353", "#26a641", "#7ee787", "#006d32", "#0e4429"]
@@ -331,8 +334,8 @@ if __name__ == "__main__":
     open(f"{OUT}/activity.svg", "w").write(activity_card(events))
     open(f"{OUT}/boss.svg", "w").write(boss_card(u))
     open(f"{OUT}/achievements.svg", "w").write(achievements_card(u))
-    projects = [r for r in u["repositories"]["nodes"] if r["name"].lower() != USER.lower()]
-    projects = sorted(projects, key=lambda r: (bool(r["description"]), r["stargazerCount"], r["pushedAt"]), reverse=True)[:4]
+    by_name = {r["name"]: r for r in u["repositories"]["nodes"]}
+    projects = [by_name[n] for n in FEATURED if n in by_name]
     for i, r in enumerate(projects):
         open(f"{OUT}/project-{i}.svg", "w").write(project_card(r))
     update_readme(projects)
