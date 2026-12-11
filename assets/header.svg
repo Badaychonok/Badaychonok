@@ -16,8 +16,8 @@
   <g font-size="15">
     <text class="line l1" x="24" y="66"><tspan fill="#39d353">$</tspan><tspan fill="#c9d1d9"> python3 whoami.py</tspan></text>
     <text class="line l2" x="24" y="98" fill="#39d353" font-size="26" font-weight="700">badaychonok</text>
-    <text class="line l3" x="24" y="128" fill="#8b949e">&gt; python developer</text>
-    <text class="line l4" x="24" y="152" fill="#8b949e">&gt; пишу код, который работает, и иногда — красиво</text>
+    <text class="line l3" x="24" y="128" fill="#8b949e">&gt; начинающий python-разработчик</text>
+    <text class="line l4" x="24" y="152" fill="#8b949e">&gt; делаю telegram-ботов, автоматизацию и бэкенд</text>
     <text class="line l5" x="24" y="176" fill="#8b949e">&gt; status: <tspan fill="#39d353">online</tspan></text>
     <text class="line l6" x="24" y="208"><tspan fill="#39d353">$</tspan><tspan class="cur" fill="#39d353"> █</tspan></text>
   </g>
