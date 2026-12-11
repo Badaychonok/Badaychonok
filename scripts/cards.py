@@ -20,7 +20,7 @@ QUERY = """
 query($login: String!) {
   user(login: $login) {
     followers { totalCount }
-    contributionsCollection { totalCommitContributions contributionCalendar { totalContributions } }
+    contributionsCollection { totalCommitContributions contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } }
     repositories(ownerAffiliations: OWNER, isFork: false, first: 100, privacy: PUBLIC, orderBy: {field: PUSHED_AT, direction: DESC}) {
       totalCount
       nodes {
@@ -181,6 +181,132 @@ def activity_card(events):
     return card(780, h + 14, "LATEST ACTIVITY", body)
 
 
+# ---------- boss fight ----------
+BOSSES = ["BUG LORD", "NULL POINTER WYRM", "INFINITE LOOP GOLEM", "MERGE CONFLICT HYDRA",
+          "SEGFAULT SHADE", "DEPRECATED WARLOCK", "SPAGHETTI CODE HORROR", "TIMEOUT REAPER"]
+BOSS_HP = 15
+RED, DARKRED = "#f85149", "#3d1214"
+BOSS_SPRITE = [
+    "..#..........#..",
+    "...#........#...",
+    "....########....",
+    "...#EE####EE#...",
+    "#..##########..#",
+    ".#.####..####.#.",
+    "..#####..#####..",
+    "#.#####..#####.#",
+    ".######..######.",
+    "..#####..#####..",
+    "#..####..####..#",
+    "....###..###....",
+]
+
+
+def days(u):
+    out = []
+    for w in u["contributionsCollection"]["contributionCalendar"]["weeks"]:
+        out += [(d["date"], d["contributionCount"]) for d in w["contributionDays"]]
+    return out
+
+
+def week_key(date):
+    return datetime.fromisoformat(date).isocalendar()[:2]
+
+
+def boss_card(u):
+    today = datetime.now(timezone.utc).date().isoformat()
+    wk = week_key(today)
+    dmg = sum(c for d, c in days(u) if week_key(d) == wk)
+    year, num = wk
+    name = BOSSES[(year * 53 + num) % len(BOSSES)]
+    hp = max(BOSS_HP - dmg, 0)
+    dead = hp == 0
+    body = ""
+    color = "#30363d" if dead else GREEN
+    for y, row in enumerate(BOSS_SPRITE):
+        for x, ch in enumerate(row):
+            if ch != ".":
+                c = (RED if not dead else "#484f58") if ch == "E" else color
+                body += f'<rect x="{30 + x*7}" y="{64 + y*7}" width="7" height="7" fill="{c}"/>'
+    if not dead:
+        body = f'<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-3;0,0" dur="1.2s" repeatCount="indefinite"/>{body}</g>'
+    status = "DEFEATED" if dead else f"HP {hp}/{BOSS_HP}"
+    cells = 34
+    on = round(cells * hp / BOSS_HP)
+    hpbar = "".join(f'<rect x="{164 + i*6}" y="104" width="5" height="12" fill="{RED if i < on else DARKRED}"/>' for i in range(cells))
+    tip = "босс повержен — новый придёт в понедельник" if dead else f"ещё {hp} коммит(ов) до победы"
+    body += (f'\n  <text x="164" y="80" font-size="15" fill="{RED if not dead else MUTED}" font-weight="700" letter-spacing="1">{name}</text>\n'
+             f'  <text x="164" y="98" font-size="11" fill="{MUTED}">урон = коммиты за неделю</text>\n'
+             f'  {hpbar}\n'
+             f'  <text x="164" y="136" font-size="12" fill="{TEXT}">{status}</text>\n'
+             f'  <text x="164" y="156" font-size="11" fill="{MUTED}">{tip}</text>\n'
+             f'  <text x="372" y="136" font-size="12" fill="{GREEN}" text-anchor="end">-{dmg} dmg</text>\n')
+    return card(390, 170, "BOSS FIGHT", body)
+
+
+# ---------- achievements ----------
+ICONS = {
+    "hello": ["..####..", ".#....#.", "#.#..#.#", "#......#", "#.#..#.#", "#..##..#", ".#....#.", "..####.."],
+    "bot":   ["...##...", "########", "#......#", "#.##.##.", "#......#", "#.####.#", "########", ".#....#."],
+    "sword": [".......#", "......#.", ".....#..", "#...#...", ".#.#....", "..#.....", ".#.#....", "#......."],
+    "fire":  ["...#....", "..##..#.", "..###.#.", ".######.", ".##.###.", "##..####", "##...###", ".######."],
+    "book":  ["########", "#..##..#", "#..##..#", "#..##..#", "#..##..#", "#..##..#", "########", "...##..."],
+    "star":  ["...##...", "...##...", "########", ".######.", "..####..", ".##..##.", "##....##", "........"],
+    "crown": ["#..##..#", "##.##.##", "########", "########", ".######.", ".######.", "........", "........"],
+    "moon":  ["..####..", ".##.....", "##......", "##......", "##......", "##......", ".##.....", "..####.."],
+}
+
+
+def max_streak(ds):
+    best = cur = 0
+    for _, c in ds:
+        cur = cur + 1 if c else 0
+        best = max(best, cur)
+    return best
+
+
+def achievements(u):
+    ds = days(u)
+    repos = u["repositories"]["nodes"]
+    commits = u["contributionsCollection"]["totalCommitContributions"]
+    langs = {e["node"]["name"] for r in repos for e in r["languages"]["edges"]}
+    bots = any("bot" in (r["name"] + " " + (r["description"] or "")).lower() for r in repos)
+    weekly = {}
+    for d, c in ds:
+        weekly[week_key(d)] = weekly.get(week_key(d), 0) + c
+    weekend = {}
+    for d, c in ds:
+        dt = datetime.fromisoformat(d)
+        if c and dt.weekday() >= 5:
+            weekend.setdefault(dt.isocalendar()[:2], set()).add(dt.weekday())
+    return [
+        ("hello", "Hello, World", "первый репозиторий", len(repos) >= 1),
+        ("bot", "Bot Maker", "сделал бота", bots),
+        ("book", "Polyglot", "4+ языка", len(langs) >= 4),
+        ("fire", "On Fire", "7 дней подряд", max_streak(ds) >= 7),
+        ("sword", "Boss Slayer", f"{BOSS_HP} коммитов/нед", any(v >= BOSS_HP for v in weekly.values())),
+        ("moon", "Weekend Coder", "кодил в сб и вс", any(len(v) == 2 for v in weekend.values())),
+        ("star", "Star Collector", "получил звезду", sum(r["stargazerCount"] for r in repos) >= 1),
+        ("crown", "Centurion", "100 коммитов", commits >= 100),
+    ]
+
+
+def achievements_card(u):
+    items = achievements(u)
+    got = sum(1 for *_, ok in items if ok)
+    body = f'  <text x="756" y="32" font-size="12" fill="{MUTED}" text-anchor="end">{got}/{len(items)} unlocked</text>\n'
+    for i, (icon, title, desc, ok) in enumerate(items):
+        cx, cy = 22 + (i % 4) * 188, 60 + (i // 4) * 74
+        body += pixel_box(cx, cy, 52, 52, s=2, fill=PANEL if ok else "#0d120f", stroke=GREEN if ok else "#1c2b20")
+        for y, row in enumerate(ICONS[icon]):
+            for x, ch in enumerate(row):
+                if ch == "#":
+                    body += f'<rect x="{cx + 10 + x*4}" y="{cy + 10 + y*4}" width="4" height="4" fill="{GREEN if ok else "#24352a"}"/>'
+        body += (f'\n  <text x="{cx + 62}" y="{cy + 22}" font-size="12" fill="{TEXT if ok else "#4d5a52"}" font-weight="700">{escape(title)}</text>\n'
+                 f'  <text x="{cx + 62}" y="{cy + 40}" font-size="10" fill="{MUTED if ok else "#3a463e"}">{escape(desc if ok else "??? " + desc)}</text>\n')
+    return card(780, 216, "ACHIEVEMENTS", body)
+
+
 def update_readme(projects):
     if not os.path.exists(README):
         return
@@ -203,6 +329,8 @@ if __name__ == "__main__":
     open(f"{OUT}/stats.svg", "w").write(stats_card(u))
     open(f"{OUT}/langs.svg", "w").write(langs_card(u))
     open(f"{OUT}/activity.svg", "w").write(activity_card(events))
+    open(f"{OUT}/boss.svg", "w").write(boss_card(u))
+    open(f"{OUT}/achievements.svg", "w").write(achievements_card(u))
     projects = [r for r in u["repositories"]["nodes"] if r["name"].lower() != USER.lower()]
     projects = sorted(projects, key=lambda r: (bool(r["description"]), r["stargazerCount"], r["pushedAt"]), reverse=True)[:4]
     for i, r in enumerate(projects):

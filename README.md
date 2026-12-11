@@ -60,6 +60,18 @@ class Badaychonok:
 
 <img src="./assets/divider.svg" width="100%">
 
+### `~/boss`
+
+<img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/boss.svg" width="49%">
+
+<img src="./assets/divider.svg" width="100%">
+
+### `~/achievements`
+
+<img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/achievements.svg" width="99%">
+
+<img src="./assets/divider.svg" width="100%">
+
 ### `~/log`
 
 <img src="https://raw.githubusercontent.com/HuySuyVCHay/HuySuyVCHay/output/activity.svg" width="99%">
