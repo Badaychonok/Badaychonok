@@ -7,7 +7,7 @@ import urllib.request
 from datetime import datetime, timezone
 from html import escape
 
-USER = os.environ.get("GH_USER", "HuySuyVCHay")
+USER = os.environ.get("GH_USER", "Badaychonok")
 OUT = sys.argv[1] if len(sys.argv) > 1 else "dist"
 README = "README.md"
 RAW = f"https://raw.githubusercontent.com/{USER}/{USER}/output"
