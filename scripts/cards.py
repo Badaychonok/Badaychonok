@@ -204,7 +204,7 @@ if __name__ == "__main__":
     open(f"{OUT}/langs.svg", "w").write(langs_card(u))
     open(f"{OUT}/activity.svg", "w").write(activity_card(events))
     projects = [r for r in u["repositories"]["nodes"] if r["name"].lower() != USER.lower()]
-    projects = sorted(projects, key=lambda r: (r["stargazerCount"], r["pushedAt"]), reverse=True)[:4]
+    projects = sorted(projects, key=lambda r: (bool(r["description"]), r["stargazerCount"], r["pushedAt"]), reverse=True)[:4]
     for i, r in enumerate(projects):
         open(f"{OUT}/project-{i}.svg", "w").write(project_card(r))
     update_readme(projects)
