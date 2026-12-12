@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="232" viewBox="0 0 780 232" font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
+  <defs><filter id="g"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <polygon points="10,2 770,2 770,6 774,6 774,10 778,10 778,222 774,222 774,226 770,226 770,230 10,230 10,226 6,226 6,222 2,222 2,10 6,10 6,6 10,6" fill="#0b0f0c" stroke="#1f6f3a" stroke-width="4" stroke-linejoin="miter"/>
+  <polygon points="14,10 766,10 766,12 768,12 768,14 770,14 770,40 768,40 768,42 766,42 766,44 14,44 14,42 12,42 12,40 10,40 10,14 12,14 12,12 14,12" fill="#0f1a12" stroke="#1f6f3a" stroke-width="2" stroke-linejoin="miter"/>
+  <rect x="22" y="22" width="10" height="10" fill="#39d353" filter="url(#g)"/>
+  <text x="42" y="32" font-size="13" fill="#7ee787" font-weight="700" letter-spacing="1">LATEST ACTIVITY</text>
+  <text x="22" y="74" font-size="12" fill="#8b949e">[2026-12-11]</text>
+  <text x="132" y="74" font-size="12" fill="#39d353" font-weight="700">push</text>
+  <text x="202" y="74" font-size="12" fill="#c9d1d9">Badaychonok</text>
+  <text x="758" y="74" font-size="11" fill="#8b949e" text-anchor="end">1 commit</text>
+  <text x="22" y="98" font-size="12" fill="#8b949e">[2026-12-11]</text>
+  <text x="132" y="98" font-size="12" fill="#39d353" font-weight="700">push</text>
+  <text x="202" y="98" font-size="12" fill="#c9d1d9">stroymaster-demo</text>
+  <text x="758" y="98" font-size="11" fill="#8b949e" text-anchor="end">1 commit</text>
+  <text x="22" y="122" font-size="12" fill="#8b949e">[2026-12-11]</text>
+  <text x="132" y="122" font-size="12" fill="#39d353" font-weight="700">push</text>
+  <text x="202" y="122" font-size="12" fill="#c9d1d9">voice-assistant-gemini</text>
+  <text x="758" y="122" font-size="11" fill="#8b949e" text-anchor="end">1 commit</text>
+  <text x="22" y="146" font-size="12" fill="#8b949e">[2026-12-11]</text>
+  <text x="132" y="146" font-size="12" fill="#39d353" font-weight="700">push</text>
+  <text x="202" y="146" font-size="12" fill="#c9d1d9">telegram-bot-template</text>
+  <text x="758" y="146" font-size="11" fill="#8b949e" text-anchor="end">1 commit</text>
+  <text x="22" y="170" font-size="12" fill="#8b949e">[2026-12-11]</text>
+  <text x="132" y="170" font-size="12" fill="#39d353" font-weight="700">push</text>
+  <text x="202" y="170" font-size="12" fill="#c9d1d9">telegram-business-bot</text>
+  <text x="758" y="170" font-size="11" fill="#8b949e" text-anchor="end">1 commit</text>
+  <text x="22" y="194" font-size="12" fill="#8b949e">[2026-12-11]</text>
+  <text x="132" y="194" font-size="12" fill="#39d353" font-weight="700">push</text>
+  <text x="202" y="194" font-size="12" fill="#c9d1d9">django-shop</text>
+  <text x="758" y="194" font-size="11" fill="#8b949e" text-anchor="end">1 commit</text>
+  <rect x="22" y="204" width="8" height="14" fill="#39d353"><animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite"/></rect>
+
+</svg>

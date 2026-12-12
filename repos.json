@@ -1,0 +1,128 @@
+[
+ {
+  "name": "Badaychonok",
+  "description": null,
+  "stargazerCount": 0,
+  "pushedAt": "2026-12-11T18:47:11Z"
+ },
+ {
+  "name": "stroymaster-demo",
+  "description": "Демо-сайт строительной компании на Django: услуги, портфолио до/после, отзывы, заявки в Telegram, админ-панель",
+  "stargazerCount": 0,
+  "pushedAt": "2026-12-11T18:37:59Z"
+ },
+ {
+  "name": "telegram-business-bot",
+  "description": "Telegram bot for business: booking with free time slots and a shop with cart (Python, pyTelegramBotAPI, Flask, SQLite)",
+  "stargazerCount": 0,
+  "pushedAt": "2026-12-11T18:37:56Z"
+ },
+ {
+  "name": "django-books-orm",
+  "description": "Работа с ORM Django: запросы к базе книг, фильтрация и агрегация",
+  "stargazerCount": 0,
+  "pushedAt": "2026-12-11T18:28:48Z"
+ },
+ {
+  "name": "django-shop",
+  "description": "Интернет-магазин на Django: каталог товаров, шаблоны, база данных",
+  "stargazerCount": 0,
+  "pushedAt": "2026-12-11T18:28:46Z"
+ },
+ {
+  "name": "telegram-bot-template",
+  "description": "Шаблон Telegram-бота на aiogram 3: обработчики, reply и inline клавиатуры, логирование",
+  "stargazerCount": 0,
+  "pushedAt": "2026-12-11T18:28:44Z"
+ },
+ {
+  "name": "uzum-seller-bot",
+  "description": "Telegram bot for Uzum Market sellers: new orders, low stock alerts, sales reports",
+  "stargazerCount": 0,
+  "pushedAt": "2026-12-11T18:16:22Z"
+ },
+ {
+  "name": "voice-assistant-gemini",
+  "description": "Голосовой помощник для Windows: распознавание речи, ответы через Gemini, управление с телефона через Telegram",
+  "stargazerCount": 1,
+  "pushedAt": "2026-12-11T18:16:20Z"
+ },
+ {
+  "name": "15",
+  "description": null,
+  "stargazerCount": 0,
+  "pushedAt": "2026-12-11T10:53:31Z"
+ },
+ {
+  "name": "14",
+  "description": null,
+  "stargazerCount": 0,
+  "pushedAt": "2026-12-06T15:51:16Z"
+ },
+ {
+  "name": "13",
+  "description": null,
+  "stargazerCount": 0,
+  "pushedAt": "2026-12-04T11:16:06Z"
+ },
+ {
+  "name": "12",
+  "description": null,
+  "stargazerCount": 0,
+  "pushedAt": "2026-12-02T11:51:09Z"
+ },
+ {
+  "name": "11",
+  "description": null,
+  "stargazerCount": 0,
+  "pushedAt": "2026-11-29T14:21:25Z"
+ },
+ {
+  "name": "10",
+  "description": null,
+  "stargazerCount": 0,
+  "pushedAt": "2026-11-27T06:12:29Z"
+ },
+ {
+  "name": "9",
+  "description": null,
+  "stargazerCount": 0,
+  "pushedAt": "2026-11-25T11:12:23Z"
+ },
+ {
+  "name": "smartphone-ai-database",
+  "description": "База смартфонов с инструментами для ИИ: Django, REST API, персоны с автоподбором, 7 tools",
+  "stargazerCount": 0,
+  "pushedAt": "2026-11-24T11:43:21Z"
+ },
+ {
+  "name": "django-library-site",
+  "description": "Сайт-библиотека на Django: шаблоны, формы, работа с базой данных",
+  "stargazerCount": 0,
+  "pushedAt": "2026-11-23T11:27:49Z"
+ },
+ {
+  "name": "django-mini-api",
+  "description": "Мини-API на Django: модели, сериализация данных, REST-эндпоинты",
+  "stargazerCount": 0,
+  "pushedAt": "2026-11-20T12:16:06Z"
+ },
+ {
+  "name": "django-my-library",
+  "description": "Библиотека на Django: модели, админ-панель, связи между таблицами",
+  "stargazerCount": 0,
+  "pushedAt": "2026-11-18T12:27:03Z"
+ },
+ {
+  "name": "aiogram3-bot",
+  "description": "Telegram-бот на Python и aiogram 3: обработчики, клавиатуры, структура проекта",
+  "stargazerCount": 0,
+  "pushedAt": "2026-09-27T11:07:27Z"
+ },
+ {
+  "name": "python-first-steps",
+  "description": "Первые программы на Python",
+  "stargazerCount": 0,
+  "pushedAt": "2026-09-20T11:32:35Z"
+ }
+]
